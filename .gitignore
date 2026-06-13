@@ -1,0 +1,64 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.env/
+
+# Environment variables
+.env
+*.env
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Temp / Generated files
+# =========================
+*.tmp
+
+# Generated PDFs (optional)
+*.pdf
+
+# Uploads / downloads
+uploads/
+downloads/
+
+# Redis dump
+dump.rdb
+
+# SQLite
+*.db
+
+# Secrets
+config.json
+
+# =========================
+# React Admin Panel
+# =========================
+print-admin/node_modules/
+print-admin/build/
+print-admin/.env
+
+# React logs
+print-admin/npm-debug.log*
+print-admin/yarn-debug.log*
+print-admin/yarn-error.log*
